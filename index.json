@@ -1,0 +1,24 @@
+{
+ "format": 1,
+ "updated": "2026-12-31T06:03Z",
+ "source": "adsb.lol globe_history (https://adsb.lol), ODbL 1.0",
+ "license": "ODbL-1.0",
+ "coverage": "Singapore-Europe",
+ "point": [
+  "minutes after takeoff",
+  "latitude",
+  "longitude",
+  "altitude in feet"
+ ],
+ "airlines": {
+  "AF": 4,
+  "AY": 2,
+  "BA": 4,
+  "KL": 2,
+  "LH": 4,
+  "LX": 2,
+  "SQ": 47,
+  "TK": 13,
+  "TR": 4
+ }
+}
