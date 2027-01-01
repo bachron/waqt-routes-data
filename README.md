@@ -1,9 +1,10 @@
 # Waqt route data
 
-Recent real flight routes between Singapore and Europe, one file per airline, updated daily.
+Recent real flight routes, one file per airline, updated daily: every Singapore Airlines and Scoot
+flight, and other airlines' flights between Singapore and Europe.
 
 - `index.json`: when it was updated and which airlines are listed.
-- `routes/<airline code>.json`: for each flight number and direction, the latest complete flight, as
+- `routes/<airline code>.json`: for each flight number and pair of airports, the latest complete flight, as
   points of `[minutes after takeoff, latitude, longitude, altitude in feet]`.
 
 ## Source and licence
