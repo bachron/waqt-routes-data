@@ -1,9 +1,9 @@
 {
  "format": 1,
- "updated": "2027-01-01T06:00Z",
+ "updated": "2027-01-01T08:12Z",
  "source": "adsb.lol globe_history (https://adsb.lol), ODbL 1.0",
  "license": "ODbL-1.0",
- "coverage": "Singapore-Europe",
+ "coverage": "All SQ and TR flights; other airlines Singapore-Europe",
  "point": [
   "minutes after takeoff",
   "latitude",
@@ -17,8 +17,8 @@
   "KL": 2,
   "LH": 4,
   "LX": 2,
-  "SQ": 47,
+  "SQ": 421,
   "TK": 13,
-  "TR": 4
+  "TR": 144
  }
 }
