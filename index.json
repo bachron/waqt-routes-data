@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2027-01-01T08:12Z",
+ "updated": "2027-01-02T06:00Z",
  "source": "adsb.lol globe_history (https://adsb.lol), ODbL 1.0",
  "license": "ODbL-1.0",
  "coverage": "All SQ and TR flights; other airlines Singapore-Europe",
@@ -17,7 +17,7 @@
   "KL": 2,
   "LH": 4,
   "LX": 2,
-  "SQ": 421,
+  "SQ": 416,
   "TK": 13,
   "TR": 144
  }
